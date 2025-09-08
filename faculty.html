@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Faculty - Mark Attendance</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f9f9f9; text-align: center; }
+    table { margin: 20px auto; border-collapse: collapse; width: 60%; }
+    th, td { border: 1px solid #ddd; padding: 10px; }
+    th { background: #007BFF; color: white; }
+    button { margin-top: 20px; padding: 10px 20px; border: none; background: green; color: white; border-radius: 5px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <h2>Faculty Panel - Mark Attendance</h2>
+  <table>
+    <tr>
+      <th>Student Name</th>
+      <th>Present</th>
+      <th>Absent</th>
+    </tr>
+    <tr>
+      <td>Student A</td>
+      <td><input type="radio" name="studentA" value="present"></td>
+      <td><input type="radio" name="studentA" value="absent"></td>
+    </tr>
+    <tr>
+      <td>Student B</td>
+      <td><input type="radio" name="studentB" value="present"></td>
+      <td><input type="radio" name="studentB" value="absent"></td>
+    </tr>
+    <tr>
+      <td>Student C</td>
+      <td><input type="radio" name="studentC" value="present"></td>
+      <td><input type="radio" name="studentC" value="absent"></td>
+    </tr>
+  </table>
+  <button onclick="alert('Attendance Submitted Successfully!')">Submit</button>
+</body>
+</html>
